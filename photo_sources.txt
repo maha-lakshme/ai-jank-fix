@@ -1,0 +1,10 @@
+14906550275_1480f7bf3f_w.jpg -> assets/photos/photo_01.jpg
+33750132165_a5c49ca9a2_w.jpg -> assets/photos/photo_02.jpg
+35080311296_f35afa74dd_w.jpg -> assets/photos/photo_03.jpg
+4019990673_40a1e7c3af_w.jpg -> assets/photos/photo_04.jpg
+40929804033_74e908f11e_w.jpg -> assets/photos/photo_05.jpg
+46352888845_ca8d7b8315_w.jpg -> assets/photos/photo_06.jpg
+51309780179_90b98d18f4_w.jpg -> assets/photos/photo_07.jpg
+8297660644_9de67b210e_w.jpg -> assets/photos/photo_08.jpg
+8756533cf94221718.64818500-768x576.jpg -> assets/photos/photo_09.jpg
+9014439799_0aca6cc33d_c.jpg -> assets/photos/photo_10.jpg
