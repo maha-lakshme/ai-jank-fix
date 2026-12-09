@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
-import 'classifier.dart';
+import 'ml/worker_classifier.dart';
 
 class HomeScreen extends StatefulWidget {
   const HomeScreen({super.key});
@@ -11,7 +11,7 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  final _classifier = Classifier();
+  final _classifier = WorkerClassifier();
   List<String> _photos = [];
   final List<String> _results = [];
   bool _busy = false;
@@ -49,7 +49,7 @@ class _HomeScreenState extends State<HomeScreen> {
       final data = await rootBundle.load(path);
       final result = await _classifier.classify(data.buffer.asUint8List());
       if (!mounted) return;
-      setState(() => _results.insert(0, '${path.split('/').last}: $result'));
+      setState(() => _results.insert(0, '${path.split('/').last}'));
     }
     setState(() {
       _busy = false;
